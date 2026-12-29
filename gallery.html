@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(160deg, #DD18F0 0%, #2a0144 100%);
+}
+
+a:link {
+  color: white;
+  background-color: transparent;
+  text-decoration: underline;
+}
+a:hover {
+  color: pink;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+}
+
+div.gallery {
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+div.gallery:hover {
+  border: 1px solid rgba(255,255,255,0.30);
+}
+
+div.gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: center;
+  color: white;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.gallery-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.responsive {
+  padding: 0 6px;
+  width: 24.999999%;
+  margin-bottom: 12px;
+}
+
+@media only screen and (max-width: 700px) {
+  .responsive {
+    width: 49.99999%;
+    margin: 6px 0;
+  }
+}
+
+@media only screen and (max-width: 500px) {
+  .responsive {
+    width: 100%;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<h1>Character Gallery</h1>
+
+<div class="gallery-row">
+<div class="responsive">
+  <div class="gallery">
+    <a href="azaria">
+      <img src="Azaria/thumbnail.png" width="600" height="400">
+    </a>
+    <div class="desc">Azaria</div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a href="sen.png">
+      <img src="Sen/thumbnail.png" width="600" height="400">
+    </a>
+    <div class="desc">Sen</div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a href="mira.png">
+      <img src="Mira/thumbnail.png" width="600" height="400">
+    </a>
+    <div class="desc">Mira</div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a href="naomi.png">
+      <img src="Naomi/thumbnail.png" width="600" height="400">
+    </a>
+    <div class="desc">Naomi</div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a href="eclipse.png">
+      <img src="Eclipse/thumbnail.png" width="600" height="400">
+    </a>
+    <div class="desc">Eclipse</div>
+  </div>
+</div>
+
+<div class="responsive">
+  <div class="gallery">
+    <a href="aurora.png">
+      <img src="Aurora/thumbnail.png" width="600" height="400">
+    </a>
+    <div class="desc">Aurora</div>
+  </div>
+</div>
+
+</body>
+</html>
